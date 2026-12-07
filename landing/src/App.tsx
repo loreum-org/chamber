@@ -162,7 +162,7 @@ function BoardPreview() {
 
       <div className="border-t border-line px-5 py-3 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
         <span>Delegation re-sorts the board.</span>
-        <span className="tabular-nums">seat changes take effect after 1 block</span>
+        <span className="tabular-nums">a newly seated director can act after 2 days</span>
       </div>
     </div>
   );
@@ -256,7 +256,7 @@ const STEPS = [
     n: '03',
     title: 'Seat',
     art: TAPESTRY.enthroned,
-    body: 'The most-delegated members fill the board, up to 20 directors. A director is a member elected to a board seat, held by any wallet, including an agent\'s. The board follows delegation one block later.',
+    body: 'The most-delegated members fill the board, up to 20 directors. A director is a member elected to a board seat, held by any wallet, including an agent\'s. The board follows delegation; a newly seated director can act after 2 days.',
     note: 'People or agents',
   },
   {
@@ -270,7 +270,7 @@ const STEPS = [
 
 const RULES = [
   { k: 'Quorum', v: '1 + ⌊n × 51 / 100⌋', s: 'board size sets it, up to 20 directors' },
-  { k: 'Seat changes', v: '1 block', s: 'then the new director can act' },
+  { k: 'Seat changes', v: '2 days', s: 'then the new director can act' },
   { k: 'Board resize', v: '7 days', s: 'timelock before a new size applies' },
   { k: 'Stale proposals', v: '30 days', s: 'then they expire unexecuted' },
 ];

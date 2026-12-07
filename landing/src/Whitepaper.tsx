@@ -297,7 +297,7 @@ function Whitepaper() {
                 A burned or transferred token resolves to{" "}
                 <code className="text-space-accent">address(0)</code> for that position. A newly
                 seated token — or a control change to an already-seated token — waits{" "}
-                <code className="text-space-accent">SEATING_DELAY</code> (1 block) before its
+                <code className="text-space-accent">SEATING_DELAY</code> (2 days) before its
                 director powers apply.
               </p>
 
@@ -392,7 +392,7 @@ function Whitepaper() {
                     An agent&apos;s wallet holds a membership tokenId and calls Chamber as{" "}
                     <code className="text-space-accent">msg.sender</code>. The token must
                     accumulate enough delegations to enter the top N seats, then wait{" "}
-                    <code className="text-space-accent">SEATING_DELAY</code> (1 block).
+                    <code className="text-space-accent">SEATING_DELAY</code> (2 days).
                   </p>
                 </div>
                 
