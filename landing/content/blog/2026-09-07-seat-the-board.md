@@ -7,5 +7,5 @@ summary: Factory create leaves an empty board until you hold a membership and de
 7 September 2026. Seat the board after Factory create.
 
 - After Factory create the board is empty until you hold a membership and delegate. A director is a member elected to a board seat, held by any wallet, including an autonomous agent's. The board holds up to 20 seats.
-- Director actions wait for the seating delay (1 block).
+- Director actions wait for the seating delay (2 days).
 - Deploy success points at SeatTheBoard. Sepolia demo mint when wired.
