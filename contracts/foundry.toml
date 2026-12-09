@@ -1,5 +1,14 @@
 [profile.default]
 
+# Foundry 1.10 scopes conflicting dependency remappings. Pin the alias the
+# upgradeable package uses so it compiles against this tree, the same copy
+# src/ imports by path. The nested OpenZeppelin checkout is the same 5.1.0
+# sources; leaving the alias scoped makes solc treat those interfaces as
+# distinct types (duplicate events, missing overrides).
+remappings = [
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+]
+
 cache = true
 
 cache_path = 'cache'
